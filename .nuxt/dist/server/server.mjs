@@ -1,0 +1,1 @@
+export { default } from "file:///Users/batman_work/workspace3.0/globe/pm_event_studio/node_modules/@nuxt/vite-builder/dist/vite-node-entry.mjs"
